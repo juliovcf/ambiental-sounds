@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <title>Mezclador de sonidos</title>
-<meta name="claude:search" content="Mezclador de sonidos ambientales en español, para concentrarse, relajarse o dormir. Se encienden hasta 20 sonidos (lluvia, viento, olas, teclado, lápiz, hoguera, cafetería...) y cada uno tiene su propio volumen. Incluye mezclas guardadas, volumen general y temporizador de apagado. Una ventana con un escritorio dibujado se anima según lo que suena. Similar a Noisli o A Soft Murmur.">
+<meta name="claude:search" content="Mezclador de sonidos ambientales en español, para concentrarse, relajarse o dormir. Se encienden hasta 22 sonidos (lluvia, viento, olas, teclado, lápiz, hoguera, cafetería, gente hablando, oficina...) y cada uno tiene su propio volumen. Incluye mezclas guardadas, volumen general y temporizador de apagado. Una ventana con un escritorio dibujado se anima según lo que suena. Similar a Noisli o A Soft Murmur.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0d353b">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -60,6 +60,7 @@ p{margin:0}.soft{color:var(--soft)}a{color:var(--ink)}
  <g data-s="arboles"><g class="run" style="transform-origin:372px 320px;animation:sway 4s ease-in-out infinite"><path d="M367 220h10v110h-10z" fill="#0c2f2d"/><path d="M372 110Q316 190 330 250Q372 276 414 250Q428 190 372 110z" fill="#14463c"/><path d="M372 110Q428 190 414 250Q394 264 376 264z" fill="#1f5f4c"/></g><g class="run" style="transform-origin:446px 320px;animation:sway 4.8s ease-in-out infinite"><path d="M442 250h8v80h-8z" fill="#0c2f2d"/><path d="M446 168Q408 230 418 274Q446 292 474 274Q484 230 446 168z" fill="#1a5244"/></g></g>
  <g data-s="hoguera"><circle cx="540" cy="296" r="44" fill="#ff8463" opacity=".28"/><g class="run" style="transform-origin:540px 316px;animation:flick .7s ease-in-out infinite"><path d="M540 258q30 30 18 54q-18 12-36 0q-10-22 18-54z" fill="#ff8463"/><path d="M541 284q14 16 8 28q-9 6-17 0q-5-12 9-28z" fill="#ffe0a3"/></g><path d="M514 312l52 12M566 312l-52 12" stroke="#3a1f1c" stroke-width="7" stroke-linecap="round"/></g>
  <g data-s="grillos" fill="#e6ff9a"><circle class="run" style="animation:blink 1.6s infinite" cx="700" cy="292" r="4"/><circle class="run" style="animation:blink 2.3s infinite" cx="742" cy="310" r="4"/><circle class="run" style="animation:blink 1.9s infinite" cx="790" cy="286" r="4"/><circle class="run" style="animation:blink 2.7s infinite" cx="478" cy="306" r="4"/><circle class="run" style="animation:blink 2.1s infinite" cx="826" cy="306" r="4"/></g>
+ <g data-s="gente"><path d="M668 334q-2-34 22-36q24 2 22 36zM722 334q-2-30 20-32q22 2 20 32z" fill="#0c2f2d"/><circle cx="690" cy="284" r="13" fill="#0c2f2d"/><circle cx="742" cy="289" r="12" fill="#0c2f2d"/><g fill="#f6ead6"><path class="run" style="animation:blink 2.4s infinite" d="M652 236h42v24h-14l-6 9-4-9h-18z"/><path class="run" style="animation:blink 2.4s -1.200s infinite" d="M730 242h42v24h-22l-5 9-5-9h-10z"/></g></g>
  <g data-s="pajaros" fill="none" stroke="#082529" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><g class="run" style="animation:fly 16s linear infinite"><path d="M430 100q12-14 20 0q8-14 20 0M490 76q10-12 17 0q7-12 17 0M500 122q9-11 15 0q6-11 15 0"/></g></g>
  <g data-s="viento" fill="none" stroke="#f3fffb" stroke-width="5" stroke-linecap="round"><path class="run" style="animation:gust 5s linear infinite" d="M420 130h150q26-2 22-22t-26-10M470 152h190"/><path class="run" style="animation:gust 7s -3s linear infinite" d="M460 206h120q24 2 20 20t-24 8M400 188h130"/></g>
  <g data-s="truenos"><path d="M560 24h220q20 40-20 50q-30 24-70 8q-40 20-74-4q-50-4-56-54z" fill="#173f4b"/><g class="run" style="animation:flash 6s linear infinite"><rect x="300" y="24" width="600" height="306" fill="#fff" opacity=".3"/><path d="M676 74l-34 60h26l-18 56 54-74h-28l22-42z" fill="#fff3b0"/></g></g>
@@ -77,6 +78,7 @@ p{margin:0}.soft{color:var(--soft)}a{color:var(--ink)}
 <g data-s="cafeteria"><path class="run" style="animation:steam 3s infinite" d="M742 408q-8-10 0-20t0-18M758 408q-8-10 0-20t0-18" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M724 416h52v34q-4 16-26 16t-26-16z" fill="#ff8463"/><path d="M750 416h26v34q-4 16-26 16z" fill="#e06a4b"/><path d="M776 424q18 0 14 14t-18 10" stroke="#e06a4b" stroke-width="6" fill="none"/></g>
 <g data-s="reloj"><circle cx="824" cy="438" r="27" fill="#f3e2c8"/><circle cx="824" cy="438" r="27" fill="none" stroke="#12363d" stroke-width="5"/><path d="M806 466l-5 8M842 466l5 8M803 414l10-8M845 414l-10-8" stroke="#12363d" stroke-width="6" stroke-linecap="round"/><path d="M824 438l10 6" stroke="#12363d" stroke-width="5" stroke-linecap="round"/><path class="run" style="transform-origin:824px 438px;animation:spin 60s steps(60) infinite" d="M824 440v-20" stroke="#ff5c3a" stroke-width="3" stroke-linecap="round"/></g>
 <g data-s="maquina"><path d="M884 384h72v34h-72z" fill="#fdf8ec"/><path d="M892 392h48M892 401h34" stroke="#8fb9b5" stroke-width="3"/><path d="M866 412h108v12H866z" fill="#0b2a2f"/><path d="M874 424h92l16 52H858z" fill="#2f7f7d"/><path d="M878 440h84M874 451h92M870 462h100" stroke="#f3e2c8" stroke-width="6" stroke-dasharray="8 5"/><circle class="run" style="animation:key .6s infinite" cx="906" cy="451" r="5" fill="#ff8463"/></g>
+<g data-s="oficina"><path d="M276 486h72l14 30H262z" fill="#12363d"/><path d="M264 478q0-18 48-18t48 18v8h-24v-9h-48v9h-24z" fill="#0b2023"/><path d="M296 493h32M293 501h38M290 509h44" stroke="#f3e2c8" stroke-width="5" stroke-dasharray="8 5"/><path class="run" style="animation:blink .5s infinite" d="M252 464q-8 10-2 22M372 464q8 10 2 22M240 456q-14 18-4 38M384 456q14 18 4 38" stroke="#ffe0a3" stroke-width="4" fill="none" stroke-linecap="round"/></g>
 <g data-s="marron"><rect x="1010" y="330" width="92" height="140" rx="10" fill="#5a2c28"/><circle cx="1056" cy="424" r="32" fill="#0b1c1f"/><circle class="run" style="animation:blink 1.2s infinite" cx="1056" cy="424" r="15" fill="#ff8463"/><circle cx="1056" cy="364" r="15" fill="#0b1c1f"/></g>
 </svg>
 
@@ -111,7 +113,7 @@ p{margin:0}.soft{color:var(--soft)}a{color:var(--ink)}
 .t:has(:focus-visible){outline:3px solid var(--hot);outline-offset:2px}
 </style>
 <div id="groups"></div>
-<p class="soft" style="font-size:14px;margin:32px 0 8px;max-width:75ch">Grabaciones reales, salvo el lápiz y el ruido marrón, que están generados por ordenador. Lluvia de alex36917 y olas de Luftrum (<a href="https://freesound.org/people/alex36917/sounds/524605/">1</a>, <a href="https://freesound.org/people/Luftrum/sounds/48412/">2</a>, licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>, recortadas); arroyo de gluckose (CC0) y grillos de Lisa Redfern (dominio público), recopilados por Blanket. El resto procede de la colección de Moodist, con licencia Pixabay o CC0.</p>
+<p class="soft" style="font-size:14px;margin:32px 0 8px;max-width:75ch">Grabaciones reales, salvo el lápiz, los timbres de teléfono y el ruido marrón, que están generados por ordenador. Lluvia de alex36917 y olas de Luftrum (<a href="https://freesound.org/people/alex36917/sounds/524605/">1</a>, <a href="https://freesound.org/people/Luftrum/sounds/48412/">2</a>, licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>, recortadas); arroyo de gluckose (CC0) y grillos de Lisa Redfern (dominio público), recopilados por Blanket. El resto procede de la colección de Moodist, con licencia Pixabay o CC0.</p>
 <p class="soft" id="off" role="status" style="font-size:14px"></p>
 </main>
 
@@ -151,13 +153,15 @@ lapiz:['Lápiz escribiendo',55,'M4 20l1-5L16 4l4 4L9 19zM14 6l4 4M13 21h8'],
 maquina:['Máquina de escribir',48.9522,'M7 9V3h10v6M4 9h16v4H4zM5 13l-2 8h18l-2-8M8 17h.1M12 17h.1M16 17h.1'],
 paginas:['Pasar páginas',65,'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14'],
 reloj:['Reloj',14,'M12 3a9 9 0 1 0 .1 0M12 7v5l3 2'],
+gente:['Gente hablando',55,'M4 5h11v8H9l-3 3v-3H4zM18 9h2v8h-2v3l-3-3h-4M7 9h.1M9.500 9h.1M12 9h.1'],
+oficina:['Oficina con teléfonos',90,'M5 10c0-6 14-6 14 0v2h-4V9.500H9V12H5zM7 14h10l2 6H5zM12 16.500v.1'],
 cafeteria:['Cafetería',75,'M4 10h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 11h2a2 2 0 0 1 0 5h-2M8 3v3M12 3v3'],
 tren:['Dentro del tren',62,'M6 4h12v13H6zM6 11h12M9 14h.1M15 14h.1M8 17l-3 4M16 17l3 4'],
 gato:['Gato ronroneando',36,'M5 20c-2-5-1-9 0-15l4 3h6l4-3c1 6 2 10 0 15zM9 12v1M15 12v1M11 16l1 1 1-1'],
 vinilo:['Crepitar de vinilo',50,'M12 3a9 9 0 1 0 .1 0M12 10a2 2 0 1 0 .1 0M12 6a6 6 0 0 1 6 6'],
 marron:['Ruido marrón',25,'M3 10v4M7 6v12M11 9v6M15 4v16M19 8v8']};
-const G=[['Al otro lado de la ventana',['lluvia','ventana','truenos','viento','arboles','olas','arroyo','pajaros','grillos','hoguera']],['Sobre la mesa',['teclado','lapiz','maquina','paginas','reloj']],['Alrededor',['cafeteria','tren','gato','vinilo','marron']]];
-const P={'Tarde de estudio':{lluvia:.55,teclado:.35,lapiz:.5},'Cabaña':{hoguera:.65,viento:.4,grillos:.2},'Playa':{olas:.7,viento:.25,pajaros:.2},'Cafetería':{cafeteria:.6,maquina:.2,paginas:.4},'Dormir':{marron:.5,ventana:.45}};
+const G=[['Al otro lado de la ventana',['lluvia','ventana','truenos','viento','arboles','olas','arroyo','pajaros','grillos','hoguera']],['Sobre la mesa',['teclado','lapiz','maquina','paginas','reloj']],['Alrededor',['gente','oficina','cafeteria','tren','gato','vinilo','marron']]];
+const P={'Tarde de estudio':{lluvia:.55,teclado:.35,lapiz:.5},'Cabaña':{hoguera:.65,viento:.4,grillos:.2},'Playa':{olas:.7,viento:.25,pajaros:.2},'Cafetería':{cafeteria:.6,maquina:.2,paginas:.4},'Oficina':{oficina:.6,teclado:.25,gente:.2},'Dormir':{marron:.5,ventana:.45}};
 const ids=Object.keys(S),has=k=>Object.hasOwn(S,k),num=(v,d)=>typeof v=='number'&&v>=0&&v<=1?v:d;
 const clean=m=>Object.fromEntries(Object.entries(m||{}).filter(([k,v])=>has(k)&&num(v,0)>0));
 let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
@@ -228,7 +232,7 @@ $('#groups').innerHTML=G.map(([t,l])=>`<h2>${t}</h2><div class="grid">`+l.map(k=
 let r='',d='';for(let y=-160;y<340;y+=40)for(let x=300;x<960;x+=40){const o=(y/40%4+4)%4*9+(x*7%23);r+=`<path d="M${x+o} ${y}l-6 24"/>`}
 for(let i=0;i<34;i++){const x=314+(i*97%572),y=40+(i*61%250);d+=i%5?`<circle cx="${x}" cy="${y}" r="${3+i%3}"/>`:`<path class="run" style="animation:drip ${4+i%4}s linear infinite" d="M${x} ${y}v22" stroke="#eafcfa" stroke-width="6" stroke-linecap="round"/>`}
 $('#rain').innerHTML=r;$('#drops').innerHTML=d;
-const back=new Set(['teclado','lapiz','maquina','paginas','reloj','cafeteria','vinilo','marron','gato','arboles']);
+const back=new Set(['teclado','lapiz','maquina','paginas','reloj','cafeteria','vinilo','marron','gato','arboles','oficina']);
 function tile(k){
  const v=on[k]||0,e=$('#t-'+k);e.classList.toggle('on',v>0);
  e.children[0].style.transform=`scaleX(${v})`;e.children[1].style.transform=`scaleX(${v})`;
